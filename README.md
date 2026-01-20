@@ -8,7 +8,7 @@ The project emphasizes maintainable PHP templates, proper use of the WordPress t
 ---
 
 ## Features
-- Custom WordPress theme (no page builders)
+- Custom WordPress theme
 - Custom Post Type for Projects
 - Archive and Single templates using WordPress template hierarchy
 - Structured project metadata using Advanced Custom Fields (ACF)
